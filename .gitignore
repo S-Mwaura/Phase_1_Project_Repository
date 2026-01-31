@@ -1,0 +1,12 @@
+# Ignore the dataset
+flight.csv
+*.csv
+# --- Visualizations---
+# Ignore locally generated images
+*.png
+# --- Tableau Desktop ---
+# Ignore local log files for Tableau Desktop
+Logs/
+My Tableau Repository/
+*.tde
+*.hyper
